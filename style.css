@@ -1,0 +1,35 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f4f6f8; color: #222; line-height: 1.6; }
+
+nav { background: #0a3d62; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; }
+#navLinks { list-style: none; display: flex; gap: 20px; }
+#menuBtn, #darkBtn { background: white; border: none; padding: 8px 12px; border-radius: 5px; cursor: pointer; }
+#menuBtn { display: none; }
+
+section { padding: 50px 20px; max-width: 800px; margin: auto; text-align: center; }
+#home { background: white; border-radius: 10px; margin-top: 20px; }
+.profile-pic { width: 120px; height: 120px; background: #0a3d62; color: white; font-size: 40px; font-weight: bold; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 15px; }
+h1 { font-size: 28px; margin-bottom: 10px; }
+h2 { color: #0a3d62; margin-bottom: 20px; }
+h3 { margin: 20px 0 10px; }
+.btn { display: inline-block; background: #0a3d62; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 15px; border: none; cursor: pointer; }
+
+.cards { display: flex; flex-wrap: wrap; gap: 15px; justify-content: center; }
+.card { background: white; padding: 20px; border-radius: 10px; width: 200px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+
+input, textarea { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ccc; border-radius: 5px; }
+footer { background: #0a3d62; color: white; text-align: center; padding: 20px; }
+
+/* Dark Mode */
+body.dark { background: #1a1a1a; color: white; }
+body.dark section, body.dark .card { background: #2a2a2a; color: white; }
+body.dark h2 { color: #4da3ff; }
+
+/* Mobile - Responsive */
+@media (max-width: 700px) {
+    #menuBtn { display: block; }
+    #navLinks { display: none; width: 100%; flex-direction: column; margin-top: 10px; }
+    #navLinks.show { display: flex; }
+    .card { width: 100%; }
+}
